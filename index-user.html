@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mahjong Ranking Viewer</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script defer src="config.js"></script>
+<script defer src="storage.js"></script>
+<script defer src="ranking.js"></script>
+<script defer src="statistics.js"></script>
+<script defer src="history.js"></script>
+
+</head>
+
+<body>
+
+<header>
+<h1>🀄</h1>
+<p>4마 반장전 승점표</p>
+</header>
+
+<section class="panel">
+<h2>누적 랭킹</h2>
+
+<table id="rankingTable">
+
+<thead>
+
+<tr>
+
+<th>순위</th>
+
+<th>이름</th>
+
+<th>누적승점</th>
+
+<th>경기수</th>
+
+<th>1등률</th>
+
+<th>2등률</th>
+
+<th>3등률</th>
+
+<th>4등률</th>
+
+<th>평균등수</th>
+
+<th>토비율</th>
+
+</tr>
+
+</thead>
+
+<tbody></tbody>
+
+</table>
+
+</section>
+
+<section class="panel">
+
+<h2>경기 기록</h2>
+
+<table id="historyTable">
+
+<thead>
+
+<tr>
+
+<th>#</th>
+
+<th>날짜</th>
+
+<th>동</th>
+
+<th>남</th>
+
+<th>서</th>
+
+<th>북</th>
+
+</tr>
+
+</thead>
+
+<tbody></tbody>
+
+</table>
+
+</section>
+
+<script>
+
+async function loadPublicData(){
+
+    const response = await fetch("data.json");
+
+    const json = await response.text();
+
+    importStorage(json);
+
+    refreshRankingTable();
+
+    refreshStatistics();
+
+    refreshHistoryTable();
+
+}
+
+window.addEventListener(
+
+    "load",
+
+    loadPublicData
+
+);
+
+</script>
+
+</body>
+
+</html>

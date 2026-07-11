@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mahjong Ranking Manager</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="config.js"></script>
+<script defer src="storage.js"></script>
+<script defer src="ranking.js"></script>
+<script defer src="statistics.js"></script>
+<script defer src="history.js"></script>
+<script defer src="csv.js"></script>
+<script defer src="ui.js"></script>
+</head>
+<body>
+<header>
+<h1>🀄</h1>
+<p>4마 반장전 승점 계산기</p>
+</header>
+
+<section class="panel">
+<h2>경기 입력</h2>
+<table class="inputTable">
+<thead><tr><th>자리</th><th>플레이어</th><th>점수</th></tr></thead>
+<tbody>
+<tr><td>동</td><td><select id="playerEast"></select></td><td><input id="scoreEast" type="number"></td></tr>
+<tr><td>남</td><td><select id="playerSouth"></select></td><td><input id="scoreSouth" type="number"></td></tr>
+<tr><td>서</td><td><select id="playerWest"></select></td><td><input id="scoreWest" type="number"></td></tr>
+<tr><td>북</td><td><select id="playerNorth"></select></td><td><input id="scoreNorth" type="number"></td></tr>
+</tbody>
+</table>
+<div class="buttons">
+<button id="saveGameBtn">경기 저장</button>
+<button id="undoGameBtn">마지막 경기 취소</button>
+<button id="resetAllBtn">전체 초기화</button>
+<button id="exportPublicBtn">공개 데이터 생성</button>
+</div>
+</section>
+
+<section class="panel">
+<h2>누적 랭킹</h2>
+<table id="rankingTable">
+<thead><tr><th>순위</th><th>이름</th><th>누적승점</th><th>경기수</th><th>1등률</th><th>2등률</th><th>3등률</th><th>4등률</th><th>평균등수</th><th>토비율</th></tr></thead>
+<tbody></tbody>
+</table>
+</section>
+
+<section class="panel">
+<h2>경기 기록</h2>
+<table id="historyTable">
+<thead><tr><th>#</th><th>날짜</th><th>동</th><th>남</th><th>서</th><th>북</th><th>삭제</th></tr></thead>
+<tbody></tbody>
+</table>
+</section>
+
+<section class="panel">
+<h2>플레이어 관리</h2>
+<input id="newPlayerName" placeholder="플레이어 이름">
+<button id="addPlayerBtn">플레이어 추가</button>
+<div id="playerList"></div>
+</section>
+
+<section class="panel">
+<h2>설정</h2>
+<table class="settingTable">
+<tr><td>우마1</td><td><input id="uma1" type="number" value="20"></td></tr>
+<tr><td>우마2</td><td><input id="uma2" type="number" value="10"></td></tr>
+<tr><td>우마3</td><td><input id="uma3" type="number" value="-10"></td></tr>
+<tr><td>우마4</td><td><input id="uma4" type="number" value="-20"></td></tr>
+<tr><td>오카</td><td><input id="oka" type="number" value="20"></td></tr>
+</table>
+</section>
+</body>
+</html>
