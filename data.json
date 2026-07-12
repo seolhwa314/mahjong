@@ -11,62 +11,45 @@
   "players": [
     {
       "name": "뮤이뮤이",
-      "totalPoint": 45,
+      "totalPoint": 70,
       "game": 2,
-      "first": 1,
-      "second": 1,
+      "first": 2,
+      "second": 0,
       "third": 0,
       "fourth": 0,
       "tobi": 0,
-      "firstRate": 50,
-      "secondRate": 50,
+      "firstRate": 100,
+      "secondRate": 0,
       "thirdRate": 0,
       "fourthRate": 0,
-      "averageRank": 1.5,
-      "averagePoint": 22.5,
+      "averageRank": 1,
+      "averagePoint": 35,
       "tobiRate": 0
     },
     {
       "name": "주띠뿡",
-      "totalPoint": -20,
+      "totalPoint": 10,
       "game": 2,
       "first": 0,
-      "second": 1,
+      "second": 2,
       "third": 0,
-      "fourth": 1,
+      "fourth": 0,
       "tobi": 0,
       "firstRate": 0,
-      "secondRate": 50,
+      "secondRate": 100,
       "thirdRate": 0,
-      "fourthRate": 50,
-      "averageRank": 3,
-      "averagePoint": -10,
+      "fourthRate": 0,
+      "averageRank": 2,
+      "averagePoint": 5,
       "tobiRate": 0
     },
     {
       "name": "블로섬",
-      "totalPoint": 20,
+      "totalPoint": -30,
       "game": 2,
-      "first": 1,
-      "second": 0,
-      "third": 1,
-      "fourth": 0,
-      "tobi": 0,
-      "firstRate": 50,
-      "secondRate": 0,
-      "thirdRate": 50,
-      "fourthRate": 0,
-      "averageRank": 2,
-      "averagePoint": 10,
-      "tobiRate": 0
-    },
-    {
-      "name": "AI",
-      "totalPoint": -15,
-      "game": 1,
       "first": 0,
       "second": 0,
-      "third": 1,
+      "third": 2,
       "fourth": 0,
       "tobi": 0,
       "firstRate": 0,
@@ -78,27 +61,44 @@
       "tobiRate": 0
     },
     {
-      "name": "냥아치",
-      "totalPoint": -30,
-      "game": 1,
+      "name": "AI",
+      "totalPoint": 0,
+      "game": 0,
       "first": 0,
       "second": 0,
       "third": 0,
-      "fourth": 1,
+      "fourth": 0,
+      "tobi": 0,
+      "firstRate": 0,
+      "secondRate": 0,
+      "thirdRate": 0,
+      "fourthRate": 0,
+      "averageRank": 0,
+      "averagePoint": 0,
+      "tobiRate": 0
+    },
+    {
+      "name": "냥아치",
+      "totalPoint": -50,
+      "game": 2,
+      "first": 0,
+      "second": 0,
+      "third": 0,
+      "fourth": 2,
       "tobi": 0,
       "firstRate": 0,
       "secondRate": 0,
       "thirdRate": 0,
       "fourthRate": 100,
       "averageRank": 4,
-      "averagePoint": -30,
+      "averagePoint": -25,
       "tobiRate": 0
     }
   ],
   "games": [
     {
-      "id": "mrhcxcm1yta5rx2t",
-      "date": "2026-07-12T05:32:49.561Z",
+      "id": "mrhcuuyajlk7kudu",
+      "date": "2026-07-12T05:30:53.362Z",
       "players": [
         "뮤이뮤이",
         "주띠뿡",
@@ -106,26 +106,26 @@
         "냥아치"
       ],
       "scores": [
-        30000,
         25000,
         25000,
-        20000
+        25000,
+        25000
       ],
       "points": [
-        40,
+        35,
         5,
         -15,
-        -30
+        -25
       ]
     },
     {
-      "id": "mrhdg8pza8fu76us",
-      "date": "2026-07-12T05:47:30.983Z",
+      "id": "mrhcuv2y4rg2cenz",
+      "date": "2026-07-12T05:30:53.530Z",
       "players": [
-        "블로섬",
         "뮤이뮤이",
-        "AI",
-        "주띠뿡"
+        "주띠뿡",
+        "블로섬",
+        "냥아치"
       ],
       "scores": [
         25000,
