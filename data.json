@@ -11,40 +11,57 @@
   "players": [
     {
       "name": "뮤이뮤이",
-      "totalPoint": 40,
-      "game": 1,
+      "totalPoint": 45,
+      "game": 2,
       "first": 1,
-      "second": 0,
-      "third": 0,
-      "fourth": 0,
-      "tobi": 0,
-      "firstRate": 100,
-      "secondRate": 0,
-      "thirdRate": 0,
-      "fourthRate": 0,
-      "averageRank": 1,
-      "averagePoint": 40,
-      "tobiRate": 0
-    },
-    {
-      "name": "주띠뿡",
-      "totalPoint": 5,
-      "game": 1,
-      "first": 0,
       "second": 1,
       "third": 0,
       "fourth": 0,
       "tobi": 0,
-      "firstRate": 0,
-      "secondRate": 100,
+      "firstRate": 50,
+      "secondRate": 50,
       "thirdRate": 0,
       "fourthRate": 0,
-      "averageRank": 2,
-      "averagePoint": 5,
+      "averageRank": 1.5,
+      "averagePoint": 22.5,
+      "tobiRate": 0
+    },
+    {
+      "name": "주띠뿡",
+      "totalPoint": -20,
+      "game": 2,
+      "first": 0,
+      "second": 1,
+      "third": 0,
+      "fourth": 1,
+      "tobi": 0,
+      "firstRate": 0,
+      "secondRate": 50,
+      "thirdRate": 0,
+      "fourthRate": 50,
+      "averageRank": 3,
+      "averagePoint": -10,
       "tobiRate": 0
     },
     {
       "name": "블로섬",
+      "totalPoint": 20,
+      "game": 2,
+      "first": 1,
+      "second": 0,
+      "third": 1,
+      "fourth": 0,
+      "tobi": 0,
+      "firstRate": 50,
+      "secondRate": 0,
+      "thirdRate": 50,
+      "fourthRate": 0,
+      "averageRank": 2,
+      "averagePoint": 10,
+      "tobiRate": 0
+    },
+    {
+      "name": "AI",
       "totalPoint": -15,
       "game": 1,
       "first": 0,
@@ -58,23 +75,6 @@
       "fourthRate": 0,
       "averageRank": 3,
       "averagePoint": -15,
-      "tobiRate": 0
-    },
-    {
-      "name": "AI",
-      "totalPoint": 0,
-      "game": 0,
-      "first": 0,
-      "second": 0,
-      "third": 0,
-      "fourth": 0,
-      "tobi": 0,
-      "firstRate": 0,
-      "secondRate": 0,
-      "thirdRate": 0,
-      "fourthRate": 0,
-      "averageRank": 0,
-      "averagePoint": 0,
       "tobiRate": 0
     },
     {
@@ -116,6 +116,28 @@
         5,
         -15,
         -30
+      ]
+    },
+    {
+      "id": "mrhdg8pza8fu76us",
+      "date": "2026-07-12T05:47:30.983Z",
+      "players": [
+        "블로섬",
+        "뮤이뮤이",
+        "AI",
+        "주띠뿡"
+      ],
+      "scores": [
+        25000,
+        25000,
+        25000,
+        25000
+      ],
+      "points": [
+        35,
+        5,
+        -15,
+        -25
       ]
     }
   ]
