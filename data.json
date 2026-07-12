@@ -11,9 +11,9 @@
   "players": [
     {
       "name": "뮤이뮤이",
-      "totalPoint": 105,
-      "game": 3,
-      "first": 3,
+      "totalPoint": 40,
+      "game": 1,
+      "first": 1,
       "second": 0,
       "third": 0,
       "fourth": 0,
@@ -23,15 +23,15 @@
       "thirdRate": 0,
       "fourthRate": 0,
       "averageRank": 1,
-      "averagePoint": 35,
+      "averagePoint": 40,
       "tobiRate": 0
     },
     {
       "name": "주띠뿡",
-      "totalPoint": 15,
-      "game": 3,
+      "totalPoint": 5,
+      "game": 1,
       "first": 0,
-      "second": 3,
+      "second": 1,
       "third": 0,
       "fourth": 0,
       "tobi": 0,
@@ -45,11 +45,11 @@
     },
     {
       "name": "블로섬",
-      "totalPoint": -45,
-      "game": 3,
+      "totalPoint": -15,
+      "game": 1,
       "first": 0,
       "second": 0,
-      "third": 3,
+      "third": 1,
       "fourth": 0,
       "tobi": 0,
       "firstRate": 0,
@@ -79,26 +79,26 @@
     },
     {
       "name": "냥아치",
-      "totalPoint": -75,
-      "game": 3,
+      "totalPoint": -30,
+      "game": 1,
       "first": 0,
       "second": 0,
       "third": 0,
-      "fourth": 3,
+      "fourth": 1,
       "tobi": 0,
       "firstRate": 0,
       "secondRate": 0,
       "thirdRate": 0,
       "fourthRate": 100,
       "averageRank": 4,
-      "averagePoint": -25,
+      "averagePoint": -30,
       "tobiRate": 0
     }
   ],
   "games": [
     {
-      "id": "mrhcuuyajlk7kudu",
-      "date": "2026-07-12T05:30:53.362Z",
+      "id": "mrhcxcm1yta5rx2t",
+      "date": "2026-07-12T05:32:49.561Z",
       "players": [
         "뮤이뮤이",
         "주띠뿡",
@@ -106,60 +106,16 @@
         "냥아치"
       ],
       "scores": [
+        30000,
         25000,
         25000,
-        25000,
-        25000
+        20000
       ],
       "points": [
-        35,
+        40,
         5,
         -15,
-        -25
-      ]
-    },
-    {
-      "id": "mrhcuv2y4rg2cenz",
-      "date": "2026-07-12T05:30:53.530Z",
-      "players": [
-        "뮤이뮤이",
-        "주띠뿡",
-        "블로섬",
-        "냥아치"
-      ],
-      "scores": [
-        25000,
-        25000,
-        25000,
-        25000
-      ],
-      "points": [
-        35,
-        5,
-        -15,
-        -25
-      ]
-    },
-    {
-      "id": "mrhcuv7uw9y0yy9w",
-      "date": "2026-07-12T05:30:53.706Z",
-      "players": [
-        "뮤이뮤이",
-        "주띠뿡",
-        "블로섬",
-        "냥아치"
-      ],
-      "scores": [
-        25000,
-        25000,
-        25000,
-        25000
-      ],
-      "points": [
-        35,
-        5,
-        -15,
-        -25
+        -30
       ]
     }
   ]
